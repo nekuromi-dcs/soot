@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://gpv4qpw7npm"]
+
+[ext_resource type="Script" uid="uid://b5vo1tg4b00fo" path="res://scenes/audio_stream_player_2d.gd" id="2_3d26k"]
+[ext_resource type="AudioStream" uid="uid://dqn0fmx8e5p81" path="res://assets/music/ending/Teddy Bear Waltz.ogg" id="2_bvfni"]
+
+[node name="end" type="Control" unique_id=623435319]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=208746765]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-1, -21, -1, 245, 320, 245, 321, 2, 320, 0, 320, -20)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1630525658]
+stream = ExtResource("2_bvfni")
+bus = &"CreepyBus"
+script = ExtResource("2_3d26k")
+
+[node name="DissonantTwin" type="AudioStreamPlayer2D" parent="AudioStreamPlayer2D" unique_id=562539257]
+stream = ExtResource("2_bvfni")
+bus = &"CreepyBus"
